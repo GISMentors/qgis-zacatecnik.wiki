@@ -29,7 +29,7 @@ Stahováním dat ze vzdálených serverů se rozumí stahování de-facto obrazo
 
 Další možností je připojní na portu (většinou) 5432 do databáze PostgreSQL a čtení dat přímo z databáze.
 
-## Ukládání hesel
+# Ukládání hesel
 Hesla se ukládají v nezašifrované podobě do konfiguračního adresáře (`c:\users\uživatel\.qgis2\`). Používají se pouze pro přístup k některým vzdáleným serverům pro čtení dat z webových služeb a pro přístupy k databázi.
 
 Při ukládání hesel QGIS varuje, že jsou uložena v nezabezpečené formě.
